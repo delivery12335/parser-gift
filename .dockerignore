@@ -1,0 +1,8 @@
+*
+!app/
+!app/*.py
+!requirements.txt
+!migrations/
+!migrations/**/*.py
+!alembic.ini
+**/__pycache__/

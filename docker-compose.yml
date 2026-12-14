@@ -1,0 +1,11 @@
+services:
+  radar:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./data:/radar/data
+      - ./logs:/radar/logs
+    restart: "on-failure:3"
+    stop_grace_period: 30s
